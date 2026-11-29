@@ -152,10 +152,10 @@ def save_combined_report(
         ax_faith.text(b.get_x() + b.get_width() / 2, v + 0.02, f"{v:.2f}", ha="center", fontsize=8, color="white")
     ax_faith.set_xticks(xx)
     ax_faith.set_xticklabels(["Real input", "Fake input"], color="gray")
-    ax_faith.set_ylim(0, 1.18)
+    ax_faith.set_ylim(0, 1.32)
     ax_faith.set_ylabel("AUC", color="#aaa", fontsize=8)
     style(ax_faith, "GradCAM++ Faithfulness (Predicted Class)")
-    ax_faith.legend(fontsize=7.5, labelcolor="white", facecolor="#1a1a1a", edgecolor="#333")
+    ax_faith.legend(fontsize=7.5, labelcolor="white", facecolor="#1a1a1a", edgecolor="#333", loc="upper right")
 
     # 3. Mean P(fake) comparison
     ax_prob = fig.add_subplot(gs[0, 2])
