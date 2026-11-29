@@ -17,12 +17,12 @@ import threading
 import traceback
 from PIL import Image
 
-import config
-from gradcam_xai import make_gradcam_overlay
-from shap_xai import make_shap_overlay
+from src import config
+from src.gradcam_xai import make_gradcam_overlay
+from src.shap_xai import make_shap_overlay
 from main import analyze_media
-from xception_model import build_xception, get_target_layer
-from face_detector import build_mtcnn
+from src.xception_model import build_xception, get_target_layer
+from src.face_detector import build_mtcnn
 
 
 _MODEL_LOCK = threading.Lock()

@@ -19,7 +19,7 @@ try:
 except ImportError as exc:
     raise ImportError("Install shap: pip install shap") from exc
 
-import config
+from . import config
 
 
 def _make_predict_fn(model: nn.Module, device: str):

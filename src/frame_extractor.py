@@ -8,7 +8,7 @@ import cv2
 import numpy as np
 from PIL import Image
 
-import config
+from . import config
 
 
 def is_image_file(path: Path) -> bool:

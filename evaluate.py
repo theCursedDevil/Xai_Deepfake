@@ -27,10 +27,10 @@ from sklearn.metrics import (
     precision_recall_curve,
 )
 
-import config
-from frame_extractor import is_image_file, is_video_file, load_media
-from face_detector import build_mtcnn, detect_faces
-from xception_model import build_xception, preprocess_faces, run_inference
+from src import config
+from src.frame_extractor import is_image_file, is_video_file, load_media
+from src.face_detector import build_mtcnn, detect_faces
+from src.xception_model import build_xception, preprocess_faces, run_inference
 
 
 def check_dataset_leakage(df: pd.DataFrame) -> list[str]:

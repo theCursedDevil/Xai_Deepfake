@@ -8,7 +8,7 @@ import numpy as np
 from PIL import Image
 from facenet_pytorch import MTCNN
 
-import config
+from . import config
 
 
 def build_mtcnn(device: str | None = None) -> MTCNN:

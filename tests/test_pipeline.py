@@ -1,3 +1,4 @@
+import sys
 import tempfile
 import unittest
 from pathlib import Path
@@ -6,14 +7,16 @@ import numpy as np
 import pandas as pd
 import torch
 
-import config
+sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
+
+from src import config
 import evaluate
-import face_detector
-import frame_extractor
-import gradcam_xai
-import metrics_report
-import shap_xai
-import xception_model
+from src import face_detector
+from src import frame_extractor
+from src import gradcam_xai
+from src import metrics_report
+from src import shap_xai
+from src import xception_model
 
 
 class TestXceptionAndConfig(unittest.TestCase):

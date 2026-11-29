@@ -6,9 +6,9 @@ from pathlib import Path
 # ---------------------------------------------------------------------------
 # Paths
 # ---------------------------------------------------------------------------
-BASE_DIR = Path(__file__).resolve().parent
+BASE_DIR = Path(__file__).resolve().parent.parent
 OUTPUT_DIR = str(BASE_DIR / "outputs")
-XCEPTION_WEIGHTS = str(BASE_DIR / "model_v3.pth")
+XCEPTION_WEIGHTS = str(BASE_DIR / "models" / "model_v3.pth")
 
 # ---------------------------------------------------------------------------
 # Compute Device (Apple Silicon MPS / CUDA / CPU)

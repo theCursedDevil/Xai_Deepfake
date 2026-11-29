@@ -12,13 +12,13 @@ import random
 import numpy as np
 import torch
 
-import config
-from frame_extractor import load_media
-from face_detector import build_mtcnn, detect_faces
-from xception_model import build_xception, preprocess_faces, run_inference, get_target_layer
-from gradcam_xai import GradCAMExplainer, compute_faithfulness, save_gradcam_dashboard
-from shap_xai import compute_shap_values, compute_sparsity, compute_temporal_stability, save_shap_dashboard
-from metrics_report import aggregate_metrics, print_summary, save_combined_report, save_single_report
+from src import config
+from src.frame_extractor import load_media
+from src.face_detector import build_mtcnn, detect_faces
+from src.xception_model import build_xception, preprocess_faces, run_inference, get_target_layer
+from src.gradcam_xai import GradCAMExplainer, compute_faithfulness, save_gradcam_dashboard
+from src.shap_xai import compute_shap_values, compute_sparsity, compute_temporal_stability, save_shap_dashboard
+from src.metrics_report import aggregate_metrics, print_summary, save_combined_report, save_single_report
 
 
 def set_seed(seed: int = config.RANDOM_SEED) -> None:

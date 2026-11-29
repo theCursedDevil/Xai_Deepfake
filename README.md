@@ -20,18 +20,25 @@ An end-to-end, Mac-compatible (Apple Silicon MPS / CPU / CUDA) explainable AI sy
 ## Project Structure
 
 ```text
-deepfake_xai/
-├── app.py               # Local Web UI (http://127.0.0.1:8000)
-├── main.py              # CLI pipeline (--input OR --real / --fake)
-├── evaluate.py          # Dataset evaluation + leakage checks + ROC/PR/CM plots
-├── config.py            # Device auto-detection (CUDA/MPS/CPU) & hyperparameters
-├── frame_extractor.py   # Image loader & uniform video frame sampler
-├── face_detector.py     # MTCNN face detection, tracking, and proportional cropping
-├── xception_model.py    # XceptionDeepfakeNet (strict=True) + batched inference
-├── gradcam_xai.py       # GradCAM++ + Gaussian-blur DAUC & IAUC + dashboard
-├── shap_xai.py          # 299x299 PartitionSHAP + Gini sparsity + stability + dashboard
-├── metrics_report.py    # JSON & comparison report generation
-├── tests/               # Unit & integration tests (unittest)
+Xai_Deepfake/
+├── app.py                   # Local Web UI (http://127.0.0.1:8000)
+├── main.py                  # CLI pipeline (--input OR --real / --fake)
+├── evaluate.py              # Dataset evaluation + leakage checks + ROC/PR/CM plots
+├── src/
+│   ├── config.py            # Device auto-detection (CUDA/MPS/CPU) & hyperparameters
+│   ├── frame_extractor.py   # Image loader & uniform video frame sampler
+│   ├── face_detector.py     # MTCNN face detection, tracking, and proportional cropping
+│   ├── xception_model.py    # XceptionDeepfakeNet (strict=True) + batched inference
+│   ├── gradcam_xai.py       # GradCAM++ + Gaussian-blur DAUC & IAUC + dashboard
+│   ├── shap_xai.py          # 299x299 PartitionSHAP + Gini sparsity + stability + dashboard
+│   └── metrics_report.py    # JSON & comparison report generation
+├── models/
+│   └── model_v3.pth         # Pretrained XceptionNet weights
+├── data/
+│   ├── real_video.mp4       # Sample real video
+│   └── fake_video.mp4       # Sample deepfake video
+├── outputs/                 # Generated dashboards & metrics JSON
+├── tests/                   # Unit & integration tests (unittest)
 ├── Dockerfile
 └── requirements.txt
 ```

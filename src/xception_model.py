@@ -17,7 +17,7 @@ try:
 except ImportError as exc:
     raise ImportError("Install timm: pip install timm") from exc
 
-import config
+from . import config
 
 
 # ---------------------------------------------------------------------------

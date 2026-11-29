@@ -12,7 +12,7 @@ import matplotlib.gridspec as gridspec
 import matplotlib.pyplot as plt
 import numpy as np
 
-import config
+from . import config
 
 
 def aggregate_metrics(

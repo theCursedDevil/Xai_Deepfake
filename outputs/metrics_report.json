@@ -1,0 +1,30 @@
+{
+  "generated_at": "2026-11-29T16:27:58.876309",
+  "threshold": 0.5,
+  "real": {
+    "label": "real",
+    "predicted_verdict": "FAKE",
+    "n_frames": 16,
+    "mean_fake_prob": 0.9964683055877686,
+    "std_fake_prob": 0.0012985346838831902,
+    "verdict_consistency": 1.0,
+    "mean_dauc": 0.9540218932554125,
+    "mean_iauc": 0.9849220603704452,
+    "top20_saliency_concentration": 0.34135658480226994,
+    "mean_sparsity": 0.47427737347681065,
+    "top_k_coverage": 0.3135793804311418
+  },
+  "fake": {
+    "label": "fake",
+    "predicted_verdict": "FAKE",
+    "n_frames": 16,
+    "mean_fake_prob": 0.9958359003067017,
+    "std_fake_prob": 0.001047811470925808,
+    "verdict_consistency": 1.0,
+    "mean_dauc": 0.9546490661799907,
+    "mean_iauc": 0.9824908347800374,
+    "top20_saliency_concentration": 0.33459327183663845,
+    "mean_sparsity": 0.46640808923526883,
+    "top_k_coverage": 0.29938066748058495
+  }
+}

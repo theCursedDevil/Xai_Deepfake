@@ -3,6 +3,5 @@ __pycache__/
 *.py[cod]
 *.pyo
 .DS_Store
-outputs/
 *.log
 .pytest_cache/

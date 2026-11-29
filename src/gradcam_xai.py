@@ -20,7 +20,7 @@ try:
 except ImportError as exc:
     raise ImportError("Install grad-cam: pip install grad-cam") from exc
 
-import config
+from . import config
 
 
 def _norm(arr: np.ndarray) -> np.ndarray:
